@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Sahabatku yang Lucu dan Imut!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Nunito', sans-serif;
+            background: linear-gradient(to bottom, #ffebf3, #c9f5ff);
+            min-height: 100vh;
+            color: #5a5a5a;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: #ff6b93;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 0px #ffe0e8;
+        }
+
+        .subtitle {
+            color: #5ec0ce;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+
+        .hearts {
+            font-size: 2rem;
+            color: #ff6b93;
+            margin: 15px 0;
+            animation: pulse 1.5s infinite;
+        }
+
+        .photo-surprise {
+            text-align: center;
+            margin: 30px 0;
+            padding: 15px;
+            background-color: #fff6f9;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .photo-surprise img {
+            max-width: 100%;
+            border-radius: 10px;
+            border: 5px solid #ffd1dc;
+            transition: transform 0.3s;
+        }
+
+        .photo-surprise img:hover {
+            transform: scale(1.02);
+        }
+
+        .message-box {
+            background-color: #f0f9ff;
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px 0;
+            position: relative;
+            border-left: 5px solid #5ec0ce;
+        }
+
+        .message-box h2 {
+            color: #5ec0ce;
+            margin-bottom: 15px;
+        }
+
+        .message-box p {
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .islamic-message {
+            background-color: #f5ffeb;
+            border-left: 5px solid #a2d45a;
+        }
+
+        .islamic-message h2 {
+            color: #7bbd3a;
+        }
+
+        .cute-element {
+            position: absolute;
+            font-size: 2rem;
+            z-index: -1;
+            opacity: 0.2;
+        }
+
+        .bubble {
+            display: inline-block;
+            background: #ffd1dc;
+            color: #ff6b93;
+            padding: 10px 20px;
+            border-radius: 30px;
+            margin: 10px 5px;
+            animation: float 5s infinite ease-in-out;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .btn-cute {
+            background-color: #ff6b93;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 30px;
+            font-size: 1rem;
+            cursor: pointer;
+            margin: 10px 5px;
+            transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(255, 107, 147, 0.3);
+        }
+
+        .btn-cute:hover {
+            background-color: #ff4d7c;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(255, 107, 147, 0.4);
+        }
+
+        .confetti {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background-color: #ff6b93;
+            opacity: 0.7;
+            border-radius: 50%;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="cute-element" style="top: 20px; right: 30px;">🐰</div>
+        <div class="cute-element" style="top: 100px; left: 40px;">🐱</div>
+        <div class="cute-element" style="bottom: 80px; right: 60px;">🌸</div>
+        <div class="cute-element" style="bottom: 150px; left: 70px;">🌷</div>
+        
+        <header>
+            <h1>Untuk Sahabatku yang Lucu dan Imut!</h1>
+            <p class="subtitle">Semoga hari-harimu selalu dipenuhi tawa dan kebahagiaan</p>
+            <div class="hearts">💖 🌸 💝 🦄 💖</div>
+        </header>
+        
+        <div class="photo-surprise">
+            <h2>Kejutan untukmu!</h2>
+            <img src="wawan.jpg" alt="Foto Spesial">
+            <p>Kamu selalu menjadi cahaya terindah dalam hidup orang-orang di sekitarmu!</p>
+        </div>
+        
+        <div class="message-box">
+            <h2>Pesan Lucu dan Menyentuh Hati</h2>
+            <p>Hai sahabatku! Kamu tahu nggak sih, senyummu itu kayak sunshine di hari mendung! Setiap kali kamu tertawa, rasanya dunia jadi lebih cerah.</p>
+            <p>Jangan pernah lupa betapa berharganya dirimu. Kamu itu spesial, unik, dan penuh dengan kebaikan yang membuat siapa pun yang mengenalmu merasa beruntung!</p>
+            <div class="bubble">Kamu itu kayak donat - manis dan bikin nagih!</div>
+            <div class="bubble">Kalau bahagia itu suara, pasti terdengar seperti tawamu!</div>
+        </div>
+        
+        <div class="message-box islamic-message">
+            <h2>Pesan Islami Tentang Jodoh</h2>
+            <p>Sahabatku, dalam Islam kita diajarkan bahwa jodoh itu sudah ditentukan oleh Allah. Percayalah bahwa ada seseorang yang sedang dipersiapkan untukmu, dan dia selalu mendoakanmu.</p>
+            <p>Rasulullah SAW bersabda: "Jika seseorang menikahi seorang wanita karena kedudukannya, maka Allah hanya akan menambah kehinaan padanya. Jika seseorang menikahi seorang wanita karena hartanya, maka Allah hanya akan menambah kefakiran padanya. Jika seseorang menikahi seorang wanita karena keturunannya, maka Allah hanya akan menambah kerendahan padanya. Tetapi jika seseorang menikahi seorang wanita dengan tujuan untuk menundukkan pandangannya dan memelihara kemaluannya serta menyambung tali silaturahmi, maka Allah memberkati wanita itu untuknya dan dia untuk wanita itu." (HR. Baihaqi)</p>
+            <p>Jangan terburu-buru, yakinlah bahwa yang terbaik akan datang pada waktunya. Fokuslah pada ibadah dan menjadi pribadi yang lebih baik.</p>
+            <div class="bubble">Jodohmu sedang diantar malaikat, sabar ya!</div>
+            <div class="bubble">Doa-doa baikmu tidak akan sia-sia</div>
+        </div>
+        
+        <div style="text-align: center; margin: 30px 0;">
+            <button class="btn-cute" id="btnHug">Kirim Pelukan Virtual</button>
+            <button class="btn-cute" id="btnConfetti">Lihat Kejutan!</button>
+        </div>
+        
+        <div class="footer">
+            <p>Dibuat dengan ❤️ untuk sahabatku yang paling lucu dan imut!</p>
+            <p>Semoga moodmu selalu ceria!</p>
+        </div>
+    </div>
+
+    <script>
+        // Efek konfeti
+        document.getElementById('btnConfetti').addEventListener('click', function() {
+            createConfetti();
+            alert('Wahhh! Lihat semua konfetinya! Kamu spesial! 💖');
+        });
+
+        // Efek pelukan
+        document.getElementById('btnHug').addEventListener('click', function() {
+            alert('🤗 Sending virtual hug to you! Kamu dicintai dan dihargai! 🤗');
+            createHearts();
+        });
+
+        // Fungsi untuk membuat konfeti
+        function createConfetti() {
+            const colors = ['#ff6b93', '#5ec0ce', '#a2d45a', '#ffd166', '#ffa38c'];
+            
+            for (let i = 0; i < 50; i++) {
+                const confetti = document.createElement('div');
+                confetti.className = 'confetti';
+                confetti.style.left = Math.random() * 100 + 'vw';
+                confetti.style.top = Math.random() * 100 + 'vh';
+                confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                confetti.style.transform = `scale(${Math.random()})`;
+                document.body.appendChild(confetti);
+                
+                // Hapus confetti setelah animasi selesai
+                setTimeout(() => {
+                    confetti.remove();
+                }, 3000);
+            }
+        }
+
+        // Fungsi untuk membuat hati
+        function createHearts() {
+            for (let i = 0; i < 10; i++) {
+                const heart = document.createElement('div');
+                heart.innerHTML = '💖';
+                heart.style.position = 'fixed';
+                heart.style.left = Math.random() * 100 + 'vw';
+                heart.style.bottom = '0';
+                heart.style.fontSize = (Math.random() * 20 + 20) + 'px';
+                heart.style.opacity = '0';
+                heart.style.animation = `floatHeart ${Math.random() * 2 + 2}s ease-in forwards`;
+                document.body.appendChild(heart);
+                
+                // Hapus hati setelah animasi selesai
+                setTimeout(() => {
+                    heart.remove();
+                }, 3000);
+            }
+            
+            // Tambahkan style untuk animasi hati
+            const style = document.createElement('style');
+            style.innerHTML = `
+                @keyframes floatHeart {
+                    0% { 
+                        opacity: 0;
+                        bottom: 0;
+                    }
+                    50% { 
+                        opacity: 1;
+                    }
+                    100% { 
+                        opacity: 0;
+                        bottom: 100vh;
+                    }
+                }
+            `;
+            document.head.appendChild(style);
+        }
+    </script>
+</body>
+</html>
